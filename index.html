@@ -1,0 +1,200 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<title> Raiyan's Dashboard</title>
+
+<body class="bg-[#eaeae9]">
+  <!-- fixed box starts -->
+
+  <!-- ham icon starts  -->
+  <div class="block lg:hidden"><button><i class="fa-solid fa-bars ml-6 mt-5 text-[gray]"></i></button>
+  </div>
+  <!-- ham icon ends  -->
+
+  <div class="hidden lg:block fixed top-0 left-0 h-full pl-5 pr-[10px]">
+    <h2 class="pt-7 text-lg font-bold">Material Shadcn
+    </h2>
+    <div class="flex gap-3 flex-col mt-4">
+      <h5 class="text-sm bg-stone-700 py-2 pl-2 pr-[100px] rounded-xl text-white">
+        <i class="fa-solid fa-user text-sm"></i> Dashboard
+      </h5>
+      <h5 class="text-sm text-gray-800">
+        <i class="fa-solid fa-user text-sm"></i> Profile
+      </h5>
+      <h5 class="text-sm text-gray-800">
+        <i class="fa-solid fa-user text-sm"></i> tables
+      </h5>
+      <h5 class="text-sm text-gray-800">
+        <i class="fa-solid fa-user text-sm"></i> notifications
+      </h5>
+    </div>
+    <div
+      class="border flex flex-col gap-3 mt-4 py-3 border-r-[#eaeae9] border-l-[#eaeae9] border-t-[gray] border-b-[gray]">
+      <h5 class="text-sm font-bold text-gray-800">AUTH PAGES
+      </h5>
+      <h5 class="text-sm text-gray-800">
+        <i class="fa-solid fa-user text-sm"></i> Sign In
+      </h5>
+      <h5 class="text-sm text-gray-800">
+        <i class="fa-solid fa-user text-sm"></i> Sign Up
+      </h5>
+    </div>
+    <div>
+      <h5 class="text-sm text-gray-800 pt-7">
+        <i class="fa-solid fa-user text-sm"></i> Documentation
+      </h5>
+    </div>
+  </div>
+  <!-- fixed box end -->
+
+  <div class="bg-white ml-2 mr-2 lg:mr-8 lg:ml-[260px] mt-6 bg-white p-3 sm:p-6 rounded-xl">
+    <div class="rounded-xl p-6 bg-[url('top-img.jpg')] bg-cover bg-center h-[250px]">
+      <h2 class="text-xl sm:text-3xl text-white font-bold">Build Amazing Teams</h2>
+      <p class="text-white pt-2 pb-4 text-sm sm:text-lg">Connect with diverse talent and create inclusive workspaces
+        that <br>drive innovation. Discover how our platform helps you build <br> stronger teams.
+      </p>
+      <button class="bg-stone-700 px-4 py-2 rounded-xl text-white"> Get Started</button>
+    </div>
+    <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-5 mx-auto">
+      <div class="p-3 border rounded-xl border-[#eaeae9]">
+        <h3 class="text-[14px]">Website View</h3>
+        <p class="text-[12px]">Last Campaign Performance</p>
+        <img src="analysis.png" alt="">
+        <p class="text-[12px]">campaign sent 2 days ago</p>
+      </div>
+      <div class="p-3 border rounded-xl border-[#eaeae9]">
+        <h3 class="text-[14px]">Website View</h3>
+        <p class="text-[12px]">Last Campaign Performance</p>
+        <img src="analysis.png" alt="">
+        <p class="text-[12px]">campaign sent 2 days ago</p>
+      </div>
+      <div class="p-3 border rounded-xl border-[#eaeae9]">
+        <h3 class="text-[14px]">Website View</h3>
+        <p class="text-[12px]">Last Campaign Performance</p>
+        <img src="analysis.png" alt="">
+        <p class="text-[12px]">campaign sent 2 days ago</p>
+      </div>
+      <div class="p-3 border rounded-xl border-[#eaeae9]">
+        <h3 class="text-[14px]">Website View</h3>
+        <p class="text-[12px]">Last Campaign Performance</p>
+        <img src="analysis.png" alt="">
+        <p class="text-[12px]">campaign sent 2 days ago</p>
+      </div>
+    </div>
+    <div class="rounded-xl border border-[#eaeae9] p-4 mt-8  overflow-x-auto">
+      <h3 class="text-[16px] font-bold">Projects</h3>
+      <p class="text-[14px] ">30 done this month</p>
+      <table class="table-auto border-separate border-spacing-y-3 w-full border mt-8">
+        <thead class="bg-gray-50">
+          <tr class="text-left text-gray-600">
+            <th class="px-4 py-2">COMPANIES</th>
+            <th class="px-4 py-2">MEMBERS</th>
+            <th class="px-4 py-2">BUDGET</th>
+            <th class="px-4 py-2">COMPLETION</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="px-4 py-2">Material XD Version</td>
+            <td class="px-4 py-2 flex-row">
+              <div class="flex -space-x-2">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+              </div>
+            </td>
+            <td class="px-4 py-2">$14,000</td>
+            <td class="px-4 py-2">
+              <div class="flex items-center gap-3">
+                <div>
+                  <h3>60%</h3>
+                </div>
+                <div class="py-[px] border rounded-full w-50">
+                  <div class="bg-black w-20 py-[5px] rounded-full"></div>
+                </div>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2">Material XD Version</td>
+            <td class="px-4 py-2 flex-row">
+              <div class="flex -space-x-2">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+              </div>
+            </td>
+            <td class="px-4 py-2">$14,000</td>
+            <td class="px-4 py-2">
+              <div class="flex items-center gap-3">
+                <div>
+                  <h3>60%</h3>
+                </div>
+                <div class="py-[px] border rounded-full w-50">
+                  <div class="bg-black w-20 py-[5px] rounded-full"></div>
+                </div>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2">Material XD Version</td>
+            <td class="px-4 py-2 flex-row">
+              <div class="flex -space-x-2">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+              </div>
+            </td>
+            <td class="px-4 py-2">$14,000</td>
+            <td class="px-4 py-2">
+              <div class="flex items-center gap-3">
+                <div>
+                  <h3>60%</h3>
+                </div>
+                <div class="py-[px] border rounded-full w-50">
+                  <div class="bg-black w-20 py-[5px] rounded-full"></div>
+                </div>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2">Material XD Version</td>
+            <td class="px-4 py-2 flex-row">
+              <div class="flex -space-x-2">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+                <img src="avatar.jfif" alt="" class="w-8 h-auto border-white rounded-full">
+              </div>
+            </td>
+            <td class="px-4 py-2">$14,000</td>
+            <td class="px-4 py-2">
+              <div class="flex items-center gap-3">
+                <div>
+                  <h3>60%</h3>
+                </div>
+                <div class="py-[px] border rounded-full w-50">
+                  <div class="bg-black w-20 py-[5px] rounded-full"></div>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+    </div>
+  </div>
+
+</body>
+
+</html>
